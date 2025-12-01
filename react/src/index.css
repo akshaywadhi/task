@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@tailwind components;
+@tailwind utilities;
+
+
+.custom-bg{
+
+  background-image: url('/bg.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: white !important;
+  background: rgba(0,0,0,0.4);
+  padding: 12px;
+  border-radius: 9999px;
+  width: 40px;
+  height: 40px;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(0,0,0,0.6);
+}
